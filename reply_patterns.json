@@ -1,0 +1,68 @@
+{
+  "0": {
+    "category_name": "Category 1",
+    "replies": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ],
+    "count": 22
+  },
+  "1": {
+    "category_name": "Category 2",
+    "replies": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ],
+    "count": 18
+  },
+  "2": {
+    "category_name": "Category 3",
+    "replies": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ],
+    "count": 12
+  },
+  "3": {
+    "category_name": "Category 4",
+    "replies": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ],
+    "count": 9
+  },
+  "4": {
+    "category_name": "Category 5",
+    "replies": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ],
+    "count": 10
+  },
+  "5": {
+    "category_name": "Category 6",
+    "replies": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ],
+    "count": 31
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "0": {
+    "id": 0,
+    "name": "Category 1",
+    "count": 22,
+    "example": "Hello World"
+  },
+  "1": {
+    "id": 1,
+    "name": "Category 2",
+    "count": 18,
+    "example": "Dear Sir,\n\nThere is no such case in our college .\n\nRegards\n\n\n\nPrincipal\n\nBrahmananda Keshab Chandra College\n\n111/2, B.T. Road, BonHooghly\n\nKolkata 700108\n\n\n\n033 2577 5878\n\n\n\n*Save the environment and "
+  },
+  "2": {
+    "id": 2,
+    "name": "Category 3",
+    "count": 12,
+    "example": "Sir/Madam,\n\nI wish to bring to your notice that my pension account appears to be\n\nblocked, as I have not received any amount this month. I have not been\n\ninformed of any reason for this. I request you"
+  },
+  "3": {
+    "id": 3,
+    "name": "Category 4",
+    "count": 9,
+    "example": "Hi"
+  },
+  "4": {
+    "id": 4,
+    "name": "Category 5",
+    "count": 10,
+    "example": "Sir/Madam,\n\nI had submitted my life certificate on [Date] at the pension office, yet my\n\npension for [Month/Year] has not been credited. Kindly check if my records\n\nare updated correctly and initiate "
+  },
+  "5": {
+    "id": 5,
+    "name": "Category 6",
+    "count": 31,
+    "example": "Respected Sir/Madam,\n\n\n\nI am writing to bring to your attention that my pension for the month of\n\nOctober 2025 has not yet been credited to my account.\n\nI retired as a Senior Lecturer in the Departmen"
+  }
+}
